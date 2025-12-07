@@ -6,6 +6,6 @@ The QR provisioning uses the standard otpauth:// format, including for motp ([Mo
 ## Optional parameters
 If you want to use the push notification support through the [multiOTP open source](https://github.com/multiOTP/multiOTP) project and the [multiOTP push gateway service](https://github.com/multiOTP/multiOTP-gateway-service), for totp or motp tokens, these additional parameters are necessary:
 <br />
-* **mouid**: the user id (a cpecific unique ID)
+* **mouid**: the user id (a specific unique ID)
 * **mosid**: the server id (a specific unique ID)
 * **mogw**: the push gateway service URL
